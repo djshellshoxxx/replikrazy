@@ -1,5 +1,11 @@
 # Replikrazy
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 Browser-only planner for mirroring a **static website** to several hosting
 destinations. You load a site (ZIP or folder); Replikrazy validates it,
 inventories every file with SHA-256 hashes, checks it against a provider

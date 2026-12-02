@@ -1,5 +1,5 @@
-:root { --bg:#fbfbfa; --fg:#1d1d1b; --muted:#5d5d58; --line:#d9d9d4; --err:#a4161a; --warn:#8a5a00; --ok:#1e6b3a; --card:#fff; }
-@media (prefers-color-scheme: dark) { :root { --bg:#141413; --fg:#ecebe6; --muted:#a3a29b; --line:#33332f; --err:#ff8a8a; --warn:#f0c060; --ok:#7fd49b; --card:#1c1c1a; } }
+:root { --bg:#f5f6f8; --fg:#171b22; --muted:#5d5d58; --line:#d9dde3; --err:#a4161a; --warn:#8a5a00; --ok:#1e6b3a; --card:#fff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0e1116; --fg:#e6e8ec; --muted:#a3a29b; --line:#2a303a; --err:#ff8a8a; --warn:#f0c060; --ok:#7fd49b; --card:#171b22; } }
 * { box-sizing: border-box; }
 body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, sans-serif; }
 header, main { max-width: 960px; margin: 0 auto; padding: 16px; }

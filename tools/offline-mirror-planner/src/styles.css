@@ -1,14 +1,14 @@
 /* Offline Mirror Planner — calm, readable, no external resources. */
 
 :root {
-  --bg: #f7f7f5;
+  --bg: #f5f6f8;
   --panel: #ffffff;
-  --text: #1d1f21;
+  --text: #171b22;
   --muted: #4a4f55;
-  --border: #c9ccd1;
-  --accent: #1f4e8c;
+  --border: #d9dde3;
+  --accent: #b3401f;
   --accent-text: #ffffff;
-  --focus: #b45309;
+  --focus: #b3401f;
   --notice-bg: #fff8e1;
   --notice-border: #8a6d00;
   --error-bg: #fdecea;
